@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Salon Name</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#d4af37"
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-black text-white">
+
+  <!-- HERO -->
+  <section class="text-center py-20 px-6">
+    <h1 class="text-4xl font-bold mb-4">Glow Beauty Salon</h1>
+    <p class="mb-6 text-lg">Premium beauty services in Colombo</p>
+    <a href="#" class="bg-primary text-white px-6 py-3 rounded-lg">
+      Book Now
+    </a>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="py-16 px-6 bg-gray-100">
+    <h2 class="text-2xl font-bold text-center mb-10">Our Services</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-gray-900 border border-gray-700">
+        <h3 class="font-semibold mb-2">Haircut</h3>
+        <p>LKR 2500</p>
+      </div>
+
+      <div class="bg-gray-900 border border-gray-700">
+        <h3 class="font-semibold mb-2">Facial</h3>
+        <p>LKR 4000</p>
+      </div>
+
+      <div class="bg-gray-900 border border-gray-700">
+        <h3 class="font-semibold mb-2">Bridal Package</h3>
+        <p>LKR 15000</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="py-16 px-6 text-center">
+    <h2 class="text-2xl font-bold mb-6">Contact Us</h2>
+    <p>077 123 4567</p>
+    <p>Colombo, Sri Lanka</p>
+  </section>
+
+  <!-- WHATSAPP BUTTON -->
+  <a href="https://wa.me/94771234567"
+     class="fixed bottom-6 right-6 bg-green-500 text-white px-5 py-3 rounded-full shadow-lg">
+     WhatsApp
+  </a>
+
+</body>
+</html>
